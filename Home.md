@@ -1,9 +1,9 @@
 Welcome to the Asar.NET wiki!
 
 ## Links to wiki sub-pages
-* How to open ASAR archive and read data from files in this archive: [here](/Opening-and-reading-ASAR-archive)
-* How to unpack existing ASAR archive: [here](/Unpacking-existing-ASAR-archive)
-* How to create new ASAR archive: [here](/Creating-new-ASAR-archives)
+* How to open ASAR archive and read data from files in this archive: [here](Opening-and-reading-ASAR-archive)
+* How to unpack existing ASAR archive: [here](Unpacking-existing-ASAR-archive)
+* How to create new ASAR archive: [here](Creating-new-ASAR-archives)
 * Documentation of all classes: [here](https://github.com/craftersmine/Asar.NET/tree/master/Docs/index.md)
 * If you encountered a bug or want a new feature, head [here](https://github.com/craftersmine/Asar.NET/issues)
 
