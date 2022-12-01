@@ -11,7 +11,7 @@ AsarArchiveUnpacker unpacker = new AsarArchiveUnpacker(archive);
 
 Unpacker class has two events that can be occurred when [unpacking whole archive](#Unpacking-whole-archive).
 
-### [`StatusChanged event
+### [`StatusChanged`](../tree/master/Docs/craftersmine.asar.net.asararchiveunpacker.md#statuschanged) event
 
 
 ## Extract one file
