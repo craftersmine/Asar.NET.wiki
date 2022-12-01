@@ -28,9 +28,9 @@ using (AsarArchive archive = new AsarArchive("path/to/archive.asar"))
 ## Reading files in archive
 You can use multiple ways to read files from archive, [read whole file as an array of bytes](#read-whole-file-as-an-array-of-bytes) or [read file as a `Stream`](#read-file-as-a-stream).
 ### Read whole file as an array of bytes
-To read whole file as an array of bytes, you can use [`AsarArchive.ReadBytesAsync(string)`](../tree/master/Docs/craftersmine.asar.net.asararchive.md#readbytesasyncstring) or [`AsarArchive.ReadBytesAsync(AsarArchiveFile)`](../tree/master/Docs/craftersmine.asar.net.asararchive.md#readbytesasyncasararchivefile)
+To read whole file as an array of bytes, you can use [`AsarArchive.ReadBytesAsync(string)`](../../tree/master/Docs/craftersmine.asar.net.asararchive.md#readbytesasyncstring) or [`AsarArchive.ReadBytesAsync(AsarArchiveFile)`](../../tree/master/Docs/craftersmine.asar.net.asararchive.md#readbytesasyncasararchivefile)
 
-First method accepts a string that contains a path to file within the archive (see it as `*archive*/path/to/file.bin`, so the path will be `/path/to/file.bin`). Second one accepts [`AsarArchiveFile`](..tree/master/Docs/craftersmine.asar.net.asararchivefile.md) which can be found using [`AsarArchive.FindFile()`](../tree/master/Docs/craftersmine.asar.net.asararchive.md#findfilestring) method.
+First method accepts a string that contains a path to file within the archive (see it as `*archive*/path/to/file.bin`, so the path will be `/path/to/file.bin`). Second one accepts [`AsarArchiveFile`](../tree/master/Docs/craftersmine.asar.net.asararchivefile.md) which can be found using [`AsarArchive.FindFile()`](../../tree/master/Docs/craftersmine.asar.net.asararchive.md#findfilestring) method.
 
 Example of reading file as an array of bytes:
 ```csharp
@@ -41,7 +41,7 @@ byte[] bytes2 = await archive.ReadBytesAsync(file);
 ```
 
 ### Read file as a stream
-You can also open file within archive as a data stream using [`AsarArchive.OpenFileAsStream(string)`](../tree/master/Docs/craftersmine.asar.net.asararchive.md#openfileasstreamstring) method or [`AsarArchive.OpenFileAsStream(AsarArchiveFile)`](../tree/master/Docs/craftersmine.asar.net.asararchive.md#openfileasstreamasararchivefile) method.
+You can also open file within archive as a data stream using [`AsarArchive.OpenFileAsStream(string)`](../../tree/master/Docs/craftersmine.asar.net.asararchive.md#openfileasstreamstring) method or [`AsarArchive.OpenFileAsStream(AsarArchiveFile)`](../../tree/master/Docs/craftersmine.asar.net.asararchive.md#openfileasstreamasararchivefile) method.
 
 These methods work similar to methods for reading files as an array of bytes, but they are returning [`Stream`](https://learn.microsoft.com/en-us/dotnet/api/system.io.stream) instead of an array of bytes.
 
