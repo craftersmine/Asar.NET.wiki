@@ -14,6 +14,8 @@ AsarArchivePackerDataBuilder builder = AsarArchivePackerDataBuilder.CreateBuilde
 
 After builder has created, you can add files to the archive using this builder.
 
+You need to keep in mind, that all Add methods are relative to archive root, so method `AddFile` will add file at the root of an archive, if you want to create a directory structure, use `AddDirectory` to add a directory of files to the archive. `AddDirectory` will add a provided directory as a directory in an archive root, so directory like `C:\some_dir\dir` will become `asar_arc.asar\dir`. All subdirectories and subfiles will be also added to this directory.
+
 Here is an example of how to add files and directories to archive:
 ```csharp
 builder.AddFile("path/to/file.bin");
